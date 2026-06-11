@@ -35,3 +35,7 @@ def test_slugify_special_chars():
 
 def test_slugify_extra_spaces():
     assert slugify("  multiple   spaces  ") == "multiple-spaces"
+
+
+def test_slugify_leading_trailing_punctuation():
+    assert slugify("!hello world!") == "hello-world"
